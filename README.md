@@ -8,7 +8,7 @@
 
 Курируемый открытый список лучших инструментов, **AI API-шлюзов**, официальных подписок в рублях и тенге, бенчмарков скорости (TTFT), кодинг-агентов и Telegram-шаблонов для разработчиков **России и Казахстана**.
 
-> **Қазақша нұсқа (Қазақстан, ₸ / USDT / Kaspi):** [`README-KK.md`](README-KK.md) • **Веб-версия с живым обновлением каждые 6 часов:** [rullm.org](https://rullm.org/) / [rullm.org/kk/](https://rullm.org/kk/)
+> **Қазақша нұсқа (Қазақстан, ₸ / USDT / Kaspi):** [`README-KK.md`](README-KK.md) • **Веб-версия (обновление каждые 6 ч):** [rullm.org](https://rullm.org/?utm_source=github&utm_medium=awesome-ru-kz) / [Калькулятор ₽/₸](https://rullm.org/calculator/?utm_source=github&utm_medium=awesome-ru-kz) / [rullm.org/kk/](https://rullm.org/kk/?utm_source=github&utm_medium=awesome-ru-kz)
 
 ---
 
@@ -27,8 +27,12 @@
 
 ## 1. Мониторинг цен и бенчмарки
 
-- **[RULLM.ORG — Рейтинг 17 AI API-шлюзов и калькулятор токенов](https://rullm.org/)** — независимое сравнение тарифов (₽ / ₸), авто-сбор публичных JSON-прайсов каждые 6 часов, замеры TTFT и открытый фид [`/radar-status.json`](https://rullm.org/radar-status.json).
-- **[Сравнение одной модели сразу по 17 шлюзам](https://rullm.org/prices/)** — DeepSeek V4.1 Flash, GPT-6.2 Sol, GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 с учётом Prompt Caching.
+- **[RULLM.ORG — Рейтинг 17 AI API-шлюзов](https://rullm.org/?utm_source=github&utm_medium=awesome-ru-kz)** — независимое сравнение тарифов (₽ / ₸), авто-сбор публичных JSON-прайсов каждые 6 часов, замеры TTFT и открытый фид [`/radar-status.json`](https://rullm.org/radar-status.json).
+- **[Интерактивный калькулятор токенов и подписок (₽ / ₸)](https://rullm.org/calculator/?utm_source=github&utm_medium=awesome-ru-kz)** — расчёт бюджета на 17 шлюзах с учётом Prompt Cache (−75%…−98%) и сравнение с официальными подписками.
+- **[Сравнение одной модели сразу по 17 шлюзам](https://rullm.org/prices/?utm_source=github&utm_medium=awesome-ru-kz)** — DeepSeek V4.1 Flash, GPT-6.2 Sol, GPT-6.2 Astra, Claude Opus 5.5, Gemini 4 с учётом Prompt Caching.
+- **[Цены всех поколений OpenAI, Claude, DeepSeek, Gemini в рублях](https://rullm.org/guides/openai-claude-deepseek-api-prices-rub-2026/?utm_source=github&utm_medium=awesome-ru-kz)** — карта соответствия GPT-4o/5/6.2, Claude Sonnet/Opus, DeepSeek V3/R1/V4.1.
+- **[Бесплатные AI API и стартовые бонусы (без зарубежной карты)](https://rullm.org/guides/free-ai-api-bonuses-2026/?utm_source=github&utm_medium=awesome-ru-kz)** — как протестировать модели за 0 ₽ или от 82 ₽ / 0,50 USDT.
+- **[Цены API для фото, видео и аудио (Flux, Seedream 5, Kling, Veo, Sora, Seedance)](https://rullm.org/guides/multimodal-image-video-ai-api-prices-2026/?utm_source=github&utm_medium=awesome-ru-kz)** — себестоимость креативов и клипов.
 - **[CLI-просмотрщик цен и открытые датасеты (RU)](https://github.com/kasaraexp/ai-sravnenie-cen-modelej-i-podpisok-ru)** — zero-dependency Node.js/Python CLI + CSV/JSON.
 - **[CLI-просмотрщик цен и датасеты (Қазақша / KZ)](https://github.com/kasaraexp/ai-baga-salystyru-zhane-resmi-zhazylymdar-kz)** — хаб для Казахстана с пересчётом в тенге и фильтром USDT/Binance Pay.
 - **[Бенчмарк скорости TTFT 2026 + cURL-тест](https://rullm.org/guides/ttft-speed-benchmark-2026/)** — как проверить реальную задержку первого токена со своего сервера в Москве или Алматы.
@@ -69,7 +73,8 @@
 ## 4. AI API для Казахстана (KZT, Kaspi/Halyk/Freedom, USDT, Binance Pay)
 
 - **[Навигатор RULLM.ORG на казахском языке](https://rullm.org/kk/)** — все цены с ориентиром в тенге (₸) и фильтром шлюзов, принимающих оплату из РК.
-- **[Гайд по оплате AI API из Казахстана](https://rullm.org/kk/guides/pay-ai-api-kazakhstan-kzt-usdt/)** — сравнение комиссий карт Kaspi, Halyk, Freedom Bank, Binance Pay (от 0,50 USDT) и USDT.
+- **[Гайд по оплате AI API из Казахстана на русском (Kaspi, Halyk, Freedom, KZT, USDT)](https://rullm.org/guides/chatgpt-claude-ai-api-kazakhstan-kaspi-ru/?utm_source=github&utm_medium=awesome-ru-kz)** — комиссии банков РК, Binance Pay и сравнение с прямым биллингом.
+- **[Гайд по оплате AI API из Казахстана (Қазақша)](https://rullm.org/kk/guides/pay-ai-api-kazakhstan-kzt-usdt/?utm_source=github&utm_medium=awesome-ru-kz)** — сравнение комиссий карт Kaspi, Halyk, Freedom Bank, Binance Pay (от 0,50 USDT) и USDT.
 - **[OpenRouter (USD эталон)](https://rullm.org/kk/review/openrouter/)** — прямая оплата казахстанскими Visa/Mastercard и 300+ моделей. ([OpenRouter vs Modelseed](https://rullm.org/kk/vs/openrouter-vs-modelseed/) • [OpenRouter vs ProxyAPI](https://rullm.org/kk/vs/openrouter-vs-proxyapi/))
 
 ---
@@ -77,7 +82,8 @@
 ## 5. Кодинг-агенты (Claude Code, Codex CLI, Cursor, OpenCode)
 
 - **[claude-code-cursor-codex-ru-kz-setup](https://github.com/kasaraexp/claude-code-cursor-codex-ru-kz-setup)** — готовые конфиги `.env`, `settings.json`, автотест честного Prompt Caching и скрипт замера TTFT.
-- **[Гайд по выбору AI API-шлюза для Claude Code, Cursor и Codex CLI](https://rullm.org/guides/claude-code-cursor-codex-api-gateways-ru/)**
+- **[Настройка Cline и Roo Code в VS Code с Prompt Caching −90%](https://rullm.org/guides/cline-roo-code-api-gateway-ru/?utm_source=github&utm_medium=awesome-ru-kz)** — разделение Architect / Code и нативный Anthropic Base URL.
+- **[Гайд по выбору AI API-шлюза для Claude Code, Cursor и Codex CLI](https://rullm.org/guides/claude-code-cursor-codex-api-gateways-ru/?utm_source=github&utm_medium=awesome-ru-kz)**
 - **[Экономия до 90% на Prompt Caching в кодинг-агентах](https://rullm.org/guides/prompt-cache-coding-agents-savings/)**
 
 ---
@@ -85,7 +91,9 @@
 ## 6. Telegram-боты, SDK и стартовые шаблоны
 
 - **[telegram-ai-bot-ru-kz-starter](https://github.com/kasaraexp/telegram-ai-bot-ru-kz-starter)** — асинхронный Telegram-бот на `aiogram 3` с переключением моделей (`/model`), скользящим окном контекста, автоматическим fallback на резервный шлюз и подсчётом расхода в ₽ / ₸.
-- **[Экономика AI Telegram-бота на 10 000 пользователей](https://rullm.org/guides/telegram-bot-ai-api-gateway-cost-guide/)**
+- **[Подключение OpenAI, Claude и DeepSeek API в n8n с оплатой в ₽ / ₸](https://rullm.org/guides/n8n-ai-api-gateway-rub-setup/?utm_source=github&utm_medium=awesome-ru-kz)** — Base URL `/v1`, Fallback Model и расчёт на 10 000 диалогов.
+- **[Свой ChatGPT на VPS: Open WebUI + AI API-шлюз (Docker)](https://rullm.org/guides/open-webui-ai-api-ru-setup/?utm_source=github&utm_medium=awesome-ru-kz)** — командный чат на 10 человек в 6× дешевле подписок.
+- **[Экономика AI Telegram-бота на 10 000 пользователей](https://rullm.org/guides/telegram-bot-ai-api-gateway-cost-guide/?utm_source=github&utm_medium=awesome-ru-kz)**
 
 ---
 
