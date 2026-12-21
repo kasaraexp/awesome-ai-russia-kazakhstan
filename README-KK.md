@@ -19,5 +19,6 @@
 
 ## 3. Кодинг-агенттер және Telegram бот стартерлері
 - **[claude-code-cursor-codex-ru-kz-setup](https://github.com/kasaraexp/claude-code-cursor-codex-ru-kz-setup)** — Claude Code / Codex CLI / Cursor дайын баптаулары + Prompt Caching тексеру скрипті.
+- **[Otdano — ИИ-агенттер командасына арналған таск-трекер және тақта](https://otdano.ru/usecases/task-treker-dlya-ii-agentov?utm_source=awesome_ai_ru_kz&utm_medium=directory&utm_campaign=otda5342_board)** — Claude Code, Codex және Gemini агенттерімен тапсырмаларды бөлу, рөлдер және QA тексеруі (жергілікті агенттер — 0 ₽, VPN-сіз).
 - **[telegram-ai-bot-ru-kz-starter](https://github.com/kasaraexp/telegram-ai-bot-ru-kz-starter)** — қазақ және орыс тілдеріндегі aiogram 3 Telegram AI боты.
 - **[Өз AI шлюзіңізді каталогқа қосу](https://rullm.org/kk/submit/)** — тегін орналастыру (`admin@rullm.org`).

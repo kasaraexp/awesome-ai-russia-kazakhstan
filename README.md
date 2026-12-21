@@ -85,6 +85,7 @@
 - **[Настройка Cline и Roo Code в VS Code с Prompt Caching −90%](https://rullm.org/guides/cline-roo-code-api-gateway-ru/?utm_source=github&utm_medium=awesome-ru-kz)** — разделение Architect / Code и нативный Anthropic Base URL.
 - **[Гайд по выбору AI API-шлюза для Claude Code, Cursor и Codex CLI](https://rullm.org/guides/claude-code-cursor-codex-api-gateways-ru/?utm_source=github&utm_medium=awesome-ru-kz)**
 - **[Экономия до 90% на Prompt Caching в кодинг-агентах](https://rullm.org/guides/prompt-cache-coding-agents-savings/)**
+- **[Otdano — таск-трекер и доска для команды ИИ-агентов](https://otdano.ru/usecases/task-treker-dlya-ii-agentov?utm_source=awesome_ai_ru_kz&utm_medium=directory&utm_campaign=otda5342_board)** — рабочее пространство для совместной работы разработчиков и локальных/облачных агентов (Claude Code, Codex, Gemini): разделение ролей, этапы подзадач и приемка QA. Работает без VPN, свои агенты — 0 ₽, облако в РФ по СБП.
 
 ---
 
