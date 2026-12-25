@@ -88,6 +88,8 @@
 
 ---
 
+- **[9RouterX](https://9routerx.yanstd.dev)** ([GitHub](https://github.com/yanstd888/9routerx), Go, MIT) — локальный self-hosted LLM-шлюз в одном бинарнике (`127.0.0.1:20128`) для Claude Code, Codex CLI, Cursor и Cline: трансляция OpenAI/Anthropic/Gemini, failover, обратимое сжатие контекста и 248 бесплатных моделей.
+
 ## 6. Telegram-боты, SDK и стартовые шаблоны
 
 - **[telegram-ai-bot-ru-kz-starter](https://github.com/kasaraexp/telegram-ai-bot-ru-kz-starter)** — асинхронный Telegram-бот на `aiogram 3` с переключением моделей (`/model`), скользящим окном контекста, автоматическим fallback на резервный шлюз и подсчётом расхода в ₽ / ₸.
