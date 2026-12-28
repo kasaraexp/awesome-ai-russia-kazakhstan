@@ -66,6 +66,7 @@
 - **[Timeweb Cloud AI](https://rullm.org/review/timeweb/)** — единый облачный договор и биллинг Timeweb, аптайм 99,4%. ([Timeweb vs Cloud.ru](https://rullm.org/vs/timeweb-vs-cloudru/))
 - **[Cloud.ru Evolution FM](https://rullm.org/review/cloudru/)** — корпоративная облачная инфраструктура РФ и контур 152-ФЗ.
 - **[VseGPT](https://rullm.org/review/vsegpt/)** — 120+ моделей, встроенный веб-чат и УПД. ([ProxyAPI vs VseGPT](https://rullm.org/vs/proxyapi-vs-vsegpt/))
+- **[kosareva.cloud](https://kosareva.cloud/)** — OpenAI- и Anthropic-совместимый API к 200+ моделям (текст, картинки, видео, озвучка) с ценами в рублях: карта РФ или СБП от 50 ₽, компаниям — счёт от 1 000 ₽. Закрывающие документы через Контур.Диадок, лимит расходов на каждый ключ.
 - **[Полный гайд по AI API для ООО и ИП (УПД, ЭДО, 152-ФЗ)](https://rullm.org/guides/ai-api-b2b-ooo-ip-upd-152fz/)**
 
 ---
