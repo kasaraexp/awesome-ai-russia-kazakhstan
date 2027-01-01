@@ -60,6 +60,9 @@
 - **[HydraAI](https://rullm.org/review/hydraai/)** — одни из самых низких цен в РФ (DeepSeek 6,60 ₽, GPT-6.2 Sol 20 ₽, Gemini 4 20 ₽), каталог 100+ моделей, СБП / USDT. ([HydraAI vs Modelseed](https://rullm.org/vs/hydraai-vs-modelseed/))
 - **[RouterAI](https://rullm.org/review/routerai/)** — крупный каталог моделей с авто-сбором цен (DeepSeek 16,69 ₽), оплата СБП и картами РФ. ([RouterAI vs ProxyAPI](https://rullm.org/vs/routerai-vs-proxyapi/))
 
+### Со своим ключом API (BYOK)
+- **[Linnex AI Router](https://linnex.io/products/ai-router)** — Со своим ключом API вы платите поставщику за модель, а Linnex передаёт запросы за 0 ₽. Доступ по заявке.
+
 ### Для бизнеса (ООО и ИП, расчётный счёт, УПД / ЭДО, 152-ФЗ)
 - **[ProxyAPI](https://rullm.org/review/proxyapi/)** — зрелый B2B-стандарт РФ с Диадок/СБИС, без обязательной подписки. ([ProxyAPI vs Modelseed](https://rullm.org/vs/proxyapi-vs-modelseed/))
 - **[Polza.ai](https://rullm.org/review/polza/)** — 400+ моделей, командные роли, УПД и Prompt Caching. ([Polza.ai vs RouterAI](https://rullm.org/vs/polza-vs-routerai/))
