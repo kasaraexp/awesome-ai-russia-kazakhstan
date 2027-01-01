@@ -21,3 +21,6 @@
 - **[claude-code-cursor-codex-ru-kz-setup](https://github.com/kasaraexp/claude-code-cursor-codex-ru-kz-setup)** — Claude Code / Codex CLI / Cursor дайын баптаулары + Prompt Caching тексеру скрипті.
 - **[telegram-ai-bot-ru-kz-starter](https://github.com/kasaraexp/telegram-ai-bot-ru-kz-starter)** — қазақ және орыс тілдеріндегі aiogram 3 Telegram AI боты.
 - **[Өз AI шлюзіңізді каталогқа қосу](https://rullm.org/kk/submit/)** — тегін орналастыру (`admin@rullm.org`).
+
+## 4. Өз API кілтіңізбен жұмыс істеу (BYOK)
+- **[Linnex AI Router](https://linnex.io/products/ai-router)** — Өз API кілтіңізді қолдансаңыз, модель ақысын провайдерге төлейсіз, ал Linnex сұрауларды тегін жібереді. Қосылу үшін өтінім беру қажет.
